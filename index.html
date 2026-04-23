@@ -1,0 +1,2530 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYITI nan Mondyal 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;700&family=Rajdhani:wght@400;600;700&family=Roboto+Condensed:wght@300;400;700&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --surface: #111827;
+    --surface2: #1a2235;
+    --border: #2a3550;
+    --text: #f0f4ff;
+    --text2: #8899bb;
+    --accent: #e8b923;
+    --accent2: #ff6b35;
+    --accent3: #00d4aa;
+    --group-a: #e74c3c;
+    --group-b: #e67e22;
+    --group-c: #f1c40f;
+    --group-d: #2ecc71;
+    --group-e: #1abc9c;
+    --group-f: #3498db;
+    --group-g: #9b59b6;
+    --group-h: #e91e8c;
+    --group-i: #ff5722;
+    --group-j: #4caf50;
+    --group-k: #00bcd4;
+    --group-l: #ff9800;
+    --knockout: #7c3aed;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Oswald', sans-serif;
+    --font-ui: 'Inter', sans-serif;
+    --radius: 12px;
+    --shadow: 0 4px 24px rgba(0,0,0,0.4);
+  }
+  .theme-light {
+    --bg: #f0f2f8;
+    --surface: #ffffff;
+    --surface2: #e8ecf4;
+    --border: #d0d8ee;
+    --text: #0d1526;
+    --text2: #5a6a8a;
+    --shadow: 0 4px 24px rgba(0,0,0,0.1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  /* ─── HEADER ─── */
+  header {
+    background: var(--surface);
+    border-bottom: 2px solid var(--accent);
+    padding: 0 24px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow);
+  }
+  .header-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    flex-wrap: wrap;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .logo-icon {
+    font-size: 32px;
+    line-height: 1;
+  }
+  .logo-text {
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .logo-sub {
+    font-family: var(--font-ui);
+    font-size: 11px;
+    color: var(--text2);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  /* ─── CONTROLS ─── */
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .ctrl-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 5px 10px;
+  }
+  .ctrl-label {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+  select, input[type="color"] {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+  }
+  input[type="color"] {
+    width: 32px;
+    height: 28px;
+    padding: 2px;
+    cursor: pointer;
+  }
+  .btn-theme {
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn-theme:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ─── COUNTDOWN ─── */
+  .countdown-bar {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+    padding: 8px 24px;
+    text-align: center;
+  }
+  .countdown-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .countdown-label {
+    font-family: var(--font-display);
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #000;
+    opacity: 0.7;
+  }
+  .countdown-units {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .cd-unit {
+    text-align: center;
+  }
+  .cd-num {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: #000;
+    line-height: 1;
+    display: block;
+  }
+  .cd-lbl {
+    font-family: var(--font-ui);
+    font-size: 9px;
+    color: rgba(0,0,0,0.6);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .cd-sep {
+    font-family: var(--font-display);
+    font-size: 24px;
+    color: rgba(0,0,0,0.4);
+    margin-top: -4px;
+  }
+
+  /* ─── MAIN ─── */
+  main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px 24px 60px;
+  }
+
+  /* ─── TABS ─── */
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 4px;
+    overflow-x: auto;
+  }
+  .tab {
+    flex: 1;
+    min-width: max-content;
+    background: transparent;
+    color: var(--text2);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: uppercase;
+  }
+  .tab:hover { color: var(--text); background: var(--surface2); }
+  .tab.active {
+    background: var(--accent);
+    color: #000;
+  }
+
+  /* ─── FILTER BAR ─── */
+  .filter-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .filter-btn {
+    background: var(--surface);
+    color: var(--text2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+  }
+  .filter-btn:hover { color: var(--text); border-color: var(--text2); }
+  .filter-btn.active { color: #000; border-color: transparent; }
+
+  /* ─── MATCH CARD ─── */
+  .phase-section { margin-bottom: 32px; }
+  .phase-title {
+    font-family: var(--font-display);
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: var(--text2);
+    margin-bottom: 16px;
+    border-left: 4px solid var(--accent);
+    padding-left: 14px;
+    text-transform: uppercase;
+  }
+  .matches-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 12px;
+  }
+  .match-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    transition: all 0.25s;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+  .match-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--group-color, var(--accent));
+    transition: height 0.2s;
+  }
+  .match-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+    border-color: var(--group-color, var(--accent));
+  }
+  .match-card:hover::before { height: 4px; }
+
+  .match-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .match-group {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--group-color, var(--accent));
+    color: #fff;
+    mix-blend-mode: normal;
+  }
+  .match-date {
+    font-family: var(--font-ui);
+    font-size: 11px;
+    color: var(--text2);
+    font-weight: 500;
+  }
+  .match-teams {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+    text-align: center;
+  }
+  .team-flag {
+    font-size: 28px;
+    line-height: 1;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  }
+  .team-name {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .vs-badge {
+    font-family: var(--font-display);
+    font-size: 20px;
+    color: var(--text2);
+    letter-spacing: 1px;
+    flex-shrink: 0;
+  }
+  .match-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    gap: 8px;
+  }
+  .match-stadium {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .match-stadium-icon { opacity: 0.6; }
+  .match-star {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 3px 7px;
+    color: var(--text2);
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: var(--font-ui);
+  }
+  .match-star:hover { border-color: var(--accent); color: var(--accent); }
+  .match-star.starred { background: var(--accent); border-color: var(--accent); color: #000; }
+  .featured-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: var(--accent2);
+    color: #fff;
+    font-family: var(--font-ui);
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+
+  /* ─── KNOCKOUT BRACKET ─── */
+  #view-bracket { display: none; }
+  .bracket-wrap {
+    overflow-x: auto;
+    padding-bottom: 20px;
+  }
+  .bracket-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 220px);
+    gap: 20px;
+    min-width: max-content;
+  }
+  .bracket-round {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 12px;
+  }
+  .bracket-round-title {
+    font-family: var(--font-display);
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-align: center;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .bracket-match {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: var(--font-ui);
+    font-size: 12px;
+  }
+  .bracket-team {
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text2);
+  }
+  .bracket-team:last-child { border-bottom: none; }
+  .bracket-team-flag { font-size: 16px; }
+
+  /* ─── GROUPS VIEW ─── */
+  #view-groups { display: none; }
+  .groups-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .group-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .group-card-header {
+    padding: 12px 16px;
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 2px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .group-card-header span { font-family: var(--font-ui); font-size: 11px; opacity: 0.7; }
+  .group-teams-list { padding: 8px 0; }
+  .group-team-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  .group-team-row:last-child { border-bottom: none; }
+  .group-team-row:hover { background: var(--surface2); }
+  .group-team-flag { font-size: 20px; }
+  .group-team-name { font-family: var(--font-body); font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* ─── STATS ─── */
+  .stats-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 36px;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .stat-lbl {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 4px;
+  }
+
+  /* ─── LEGEND ─── */
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-ui);
+    font-size: 11px;
+    color: var(--text2);
+  }
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ─── SEARCH ─── */
+  .search-wrap {
+    position: relative;
+    flex: 1;
+    min-width: 200px;
+  }
+  .search-input {
+    width: 100%;
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px 8px 32px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .search-input:focus { border-color: var(--accent); }
+  .search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text2);
+    font-size: 13px;
+  }
+
+  /* ─── UPCOMING ─── */
+  .next-match-banner {
+    background: linear-gradient(135deg, var(--surface) 0%, var(--surface2) 100%);
+    border: 2px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .next-label {
+    font-family: var(--font-display);
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  .next-match-teams {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: var(--font-display);
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+  .next-match-time {
+    font-family: var(--font-ui);
+    font-size: 13px;
+    color: var(--text2);
+    text-align: right;
+  }
+
+  /* ─── RESPONSIVE / MOBILE ─── */
+  @media (max-width: 700px) {
+    header { padding: 0 12px; }
+    .header-inner {
+      flex-wrap: nowrap;
+      padding: 10px 0;
+      gap: 10px;
+      align-items: center;
+    }
+    .header-inner > div:first-child { flex-shrink: 0; }
+    /* Hide desktop controls on mobile — they live in the sidebar */
+    .controls .ctrl-group,
+    .controls .btn-theme { display: none; }
+    /* Keep search visible but compact */
+    .controls { flex: 1; min-width: 0; }
+    .search-wrap { min-width: 0; width: 100%; }
+    .logo-text { font-size: 15px; letter-spacing: 1px; }
+    .logo-sub { font-size: 9px; letter-spacing: 1px; }
+    .logo-icon { font-size: 22px; }
+    main { padding: 12px 10px 60px; }
+    .matches-grid { grid-template-columns: 1fr; }
+    .stats-bar { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat-card { padding: 10px 6px; }
+    .stat-num { font-size: 26px; }
+    .tabs { gap: 2px; padding: 3px; }
+    .tab { padding: 8px 10px; font-size: 11px; letter-spacing: 0; }
+    .countdown-bar { padding: 6px 12px; }
+    .countdown-label { font-size: 11px; letter-spacing: 1px; }
+    .cd-num { font-size: 22px; }
+    .countdown-units { gap: 8px; }
+    .sidebar { width: 88vw; }
+  }
+
+  /* Sidebar settings section for mobile controls */
+  .sidebar-settings { padding: 16px; }
+  .sidebar-settings-title {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .sidebar-settings-title::after { content:''; flex:1; height:1px; background:var(--border); }
+  .sidebar-setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    gap: 12px;
+  }
+  .sidebar-setting-row:last-child { border-bottom: none; }
+  .sidebar-setting-label {
+    font-family: var(--font-ui);
+    font-size: 12px;
+    color: var(--text2);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    flex-shrink: 0;
+  }
+
+  /* ─── SCORE BADGE ON CARD ─── */
+  .score-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 6px 0 4px;
+  }
+  .score-num {
+    font-family: var(--font-display);
+    font-size: 26px;
+    color: var(--accent);
+    line-height: 1;
+    min-width: 28px;
+    text-align: center;
+  }
+  .score-sep {
+    font-family: var(--font-display);
+    font-size: 20px;
+    color: var(--text2);
+  }
+  .score-scorers {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 4px;
+    padding: 0 4px;
+  }
+  .match-card.has-score { cursor: pointer; }
+  .match-card.has-score:hover { border-color: var(--accent); }
+  .edit-hint {
+    font-family: var(--font-ui);
+    font-size: 9px;
+    color: var(--text2);
+    text-align: center;
+    opacity: 0.5;
+    margin-bottom: 2px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* ─── MODAL ─── */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 16px 60px rgba(0,0,0,0.6);
+    overflow: hidden;
+    animation: modalIn 0.2s ease;
+  }
+  @keyframes modalIn {
+    from { opacity: 0; transform: translateY(16px) scale(0.97); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .modal-header {
+    background: linear-gradient(135deg, var(--surface2), var(--surface));
+    border-bottom: 2px solid var(--accent);
+    padding: 18px 20px 14px;
+  }
+  .modal-matchup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+  .modal-team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+    text-align: center;
+  }
+  .modal-flag { font-size: 32px; line-height: 1; }
+  .modal-name {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .modal-vs {
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--text2);
+  }
+  .modal-meta {
+    font-family: var(--font-ui);
+    font-size: 11px;
+    color: var(--text2);
+    text-align: center;
+    letter-spacing: 1px;
+  }
+  .modal-body { padding: 20px; }
+
+  /* Score inputs */
+  .score-inputs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .score-input-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .score-input-label {
+    font-family: var(--font-ui);
+    font-size: 9px;
+    color: var(--text2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .score-input {
+    width: 64px;
+    height: 64px;
+    background: var(--surface2);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    color: var(--accent);
+    font-family: var(--font-display);
+    font-size: 36px;
+    text-align: center;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .score-input:focus { border-color: var(--accent); }
+  .score-dash {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: var(--text2);
+    margin-top: 18px;
+  }
+
+  /* Scorers */
+  .scorers-section { margin-bottom: 20px; }
+  .scorers-title {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .scorers-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .scorer-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    align-items: center;
+  }
+  .scorer-select {
+    flex: 1;
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    outline: none;
+  }
+  .scorer-min {
+    width: 64px;
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 8px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    outline: none;
+    text-align: center;
+  }
+  .scorer-del {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text2);
+    font-size: 14px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    flex-shrink: 0;
+  }
+  .scorer-del:hover { border-color: #e74c3c; color: #e74c3c; }
+  .btn-add-scorer {
+    background: none;
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    color: var(--text2);
+    font-family: var(--font-ui);
+    font-size: 11px;
+    padding: 7px 14px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s;
+    letter-spacing: 1px;
+  }
+  .btn-add-scorer:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* Modal footer */
+  .modal-footer {
+    display: flex;
+    gap: 8px;
+    padding: 0 20px 20px;
+  }
+  .btn-cancel {
+    flex: 1;
+    background: var(--surface2);
+    color: var(--text2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: uppercase;
+  }
+  .btn-cancel:hover { border-color: var(--text2); color: var(--text); }
+  .btn-save {
+    flex: 2;
+    background: var(--accent);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    padding: 11px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-transform: uppercase;
+  }
+  .btn-save:hover { opacity: 0.85; }
+  .btn-clear {
+    background: none;
+    border: 1px solid var(--border);
+    color: var(--text2);
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-family: var(--font-ui);
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .btn-clear:hover { border-color: #e74c3c; color: #e74c3c; }
+
+  /* ─── EXPORT BUTTON ─── */
+  .btn-export {
+    background: var(--surface2);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+  }
+  .btn-export:hover { background: var(--accent); color: #000; }
+
+  /* ─── MENU BUTTON ─── */
+  .btn-menu {
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    flex-shrink: 0;
+  }
+  .btn-menu:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ─── SIDEBAR ─── */
+  .sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 200;
+  }
+  .sidebar-overlay.open { display: block; }
+  .sidebar {
+    position: fixed;
+    top: 0; left: 0; bottom: 0;
+    width: 320px;
+    max-width: 90vw;
+    background: var(--surface);
+    border-right: 2px solid var(--accent);
+    z-index: 201;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(-100%);
+    transition: transform 0.3s cubic-bezier(0.4,0,0.2,1);
+    overflow: hidden;
+  }
+  .sidebar.open { transform: translateX(0); }
+  .sidebar-header {
+    background: linear-gradient(135deg, var(--surface2), var(--surface));
+    border-bottom: 1px solid var(--border);
+    padding: 20px 20px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+  .sidebar-title {
+    font-family: var(--font-display);
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: var(--accent);
+  }
+  .sidebar-close {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text2);
+    font-size: 18px;
+    width: 32px; height: 32px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+  .sidebar-close:hover { border-color: var(--accent); color: var(--accent); }
+  .sidebar-nav {
+    padding: 12px 0;
+    flex-shrink: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .sidebar-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 20px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text2);
+    cursor: pointer;
+    transition: all 0.15s;
+    border-left: 3px solid transparent;
+  }
+  .sidebar-nav-item:hover { color: var(--text); background: var(--surface2); }
+  .sidebar-nav-item.active { color: var(--accent); border-left-color: var(--accent); background: var(--surface2); }
+  .sidebar-nav-icon { font-size: 18px; flex-shrink: 0; }
+  .sidebar-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0;
+  }
+  .sidebar-section { display: none; }
+  .sidebar-section.active { display: block; }
+
+  /* ─── SIDEBAR: ÉQUIPES ─── */
+  .team-search-wrap {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    z-index: 2;
+  }
+  .team-search {
+    width: 100%;
+    background: var(--surface2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px 8px 32px;
+    font-family: var(--font-ui);
+    font-size: 12px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .team-search:focus { border-color: var(--accent); }
+  .team-search-icon {
+    position: absolute;
+    left: 26px; top: 50%;
+    transform: translateY(-50%);
+    color: var(--text2);
+    font-size: 13px;
+    pointer-events: none;
+  }
+  .teams-list {
+    padding: 8px 0;
+  }
+  .team-list-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background 0.15s;
+    border-bottom: 1px solid var(--border);
+  }
+  .team-list-item:hover { background: var(--surface2); }
+  .team-list-flag { font-size: 22px; flex-shrink: 0; }
+  .team-list-info { flex: 1; min-width: 0; }
+  .team-list-name {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .team-list-meta {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+    margin-top: 1px;
+  }
+  .team-list-group {
+    font-family: var(--font-display);
+    font-size: 13px;
+    color: var(--text2);
+    flex-shrink: 0;
+  }
+
+  /* ─── TEAM FICHE ─── */
+  .team-fiche {
+    display: none;
+    padding: 0;
+  }
+  .team-fiche.active { display: block; }
+  .fiche-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    font-family: var(--font-ui);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text2);
+    cursor: pointer;
+    border-bottom: 1px solid var(--border);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.15s;
+  }
+  .fiche-back:hover { color: var(--accent); }
+  .fiche-hero {
+    background: linear-gradient(135deg, var(--surface2), var(--surface));
+    padding: 24px 20px 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .fiche-flag { font-size: 56px; line-height: 1; margin-bottom: 8px; }
+  .fiche-name {
+    font-family: var(--font-display);
+    font-size: 26px;
+    letter-spacing: 3px;
+    color: var(--text);
+    text-transform: uppercase;
+  }
+  .fiche-group {
+    font-family: var(--font-ui);
+    font-size: 11px;
+    color: var(--text2);
+    margin-top: 4px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .fiche-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .fiche-stat {
+    background: var(--surface);
+    padding: 14px 12px;
+    text-align: center;
+  }
+  .fiche-stat-num {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .fiche-stat-lbl {
+    font-family: var(--font-ui);
+    font-size: 9px;
+    color: var(--text2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 3px;
+  }
+  .fiche-titles {
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .fiche-section-title {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text2);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .fiche-section-title::after { content:''; flex:1; height:1px; background:var(--border); }
+  .fiche-titles-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .fiche-title-badge {
+    background: var(--accent);
+    color: #000;
+    font-family: var(--font-display);
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+  }
+  .fiche-matches {
+    padding: 16px;
+  }
+  .fiche-match-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    gap: 8px;
+  }
+  .fiche-match-row:last-child { border-bottom: none; }
+  .fiche-match-teams {
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text);
+    flex: 1;
+  }
+  .fiche-match-date {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+  }
+  .fiche-match-score {
+    font-family: var(--font-display);
+    font-size: 16px;
+    color: var(--accent);
+    min-width: 48px;
+    text-align: right;
+  }
+
+  /* ─── SIDEBAR: PALMARÈS ─── */
+  .palmares-list { padding: 0; }
+  .palmares-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  .palmares-item:hover { background: var(--surface2); }
+  .palmares-year {
+    font-family: var(--font-display);
+    font-size: 18px;
+    color: var(--accent);
+    min-width: 52px;
+    letter-spacing: 1px;
+  }
+  .palmares-flag { font-size: 24px; flex-shrink: 0; }
+  .palmares-info { flex: 1; }
+  .palmares-winner {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+  .palmares-host {
+    font-family: var(--font-ui);
+    font-size: 10px;
+    color: var(--text2);
+    margin-top: 2px;
+  }
+  .palmares-num {
+    font-family: var(--font-display);
+    font-size: 11px;
+    color: var(--text2);
+    letter-spacing: 1px;
+  }
+  .palmares-trophy { font-size: 16px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <button class="btn-menu" onclick="openSidebar()">☰ Menu</button>
+      <div class="logo">
+        <div class="logo-icon">⚽</div>
+        <div>
+          <div class="logo-text">AYITI nan Mondyal</div>
+          <div class="logo-sub">11 Juin — 19 Juillet · USA · Canada · Mexique</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <!-- Search -->
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input class="search-input" id="searchInput" type="text" placeholder="Chercher un pays, un stade…" oninput="filterSearch()">
+      </div>
+
+      <!-- Font -->
+      <div class="ctrl-group">
+        <span class="ctrl-label">Police</span>
+        <select onchange="setFont(this.value)">
+          <option value="'Bebas Neue', sans-serif">Bebas Neue</option>
+          <option value="'Oswald', sans-serif" selected>Oswald</option>
+          <option value="'Rajdhani', sans-serif">Rajdhani</option>
+          <option value="'Roboto Condensed', sans-serif">Roboto Condensed</option>
+          <option value="'Playfair Display', serif">Playfair Display</option>
+          <option value="'Space Grotesk', sans-serif">Space Grotesk</option>
+        </select>
+      </div>
+
+      <!-- Accent color -->
+      <div class="ctrl-group">
+        <span class="ctrl-label">Accent</span>
+        <input type="color" id="accentPicker" value="#e8b923" oninput="setAccent(this.value)">
+      </div>
+
+      <!-- Secondary color -->
+      <div class="ctrl-group">
+        <span class="ctrl-label">Secondaire</span>
+        <input type="color" id="accentPicker2" value="#ff6b35" oninput="setAccent2(this.value)">
+      </div>
+
+      <!-- Theme toggle -->
+      <button class="btn-theme" id="themeBtn" onclick="toggleTheme()">
+        <span id="themeIcon">☀️</span>
+        <span id="themeLabel">Clair</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ─── SIDEBAR ─── -->
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-title">MENU</div>
+    <button class="sidebar-close" onclick="closeSidebar()">✕</button>
+  </div>
+  <div class="sidebar-nav">
+    <div class="sidebar-nav-item active" onclick="switchSidebarSection('accueil', this)">
+      <span class="sidebar-nav-icon">🏠</span> Accueil
+    </div>
+    <div class="sidebar-nav-item" onclick="switchSidebarSection('equipes', this)">
+      <span class="sidebar-nav-icon">🌍</span> Informations sur les équipes
+    </div>
+    <div class="sidebar-nav-item" onclick="switchSidebarSection('palmares', this)">
+      <span class="sidebar-nav-icon">🏆</span> Palmarès
+    </div>
+    <div class="sidebar-nav-item" onclick="switchSidebarSection('reglages', this)">
+      <span class="sidebar-nav-icon">⚙️</span> Réglages
+    </div>
+  </div>
+  <div class="sidebar-content">
+
+    <!-- ACCUEIL -->
+    <div class="sidebar-section active" id="section-accueil">
+      <div style="padding:20px 16px;">
+        <div style="font-family:var(--font-display);font-size:28px;color:var(--accent);letter-spacing:2px;margin-bottom:6px;">AYITI nan Mondyal</div>
+        <div style="font-family:var(--font-ui);font-size:12px;color:var(--text2);line-height:1.7;margin-bottom:18px;">
+          Ton calendrier complet de la Coupe du Monde 2026. Suis chaque match, entre les scores, marque tes favoris.
+        </div>
+        <div style="background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:14px;margin-bottom:12px;">
+          <div style="font-family:var(--font-ui);font-size:10px;color:var(--text2);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;">Haïti dans ce Mondial</div>
+          <div style="font-family:var(--font-body);font-size:13px;color:var(--text);line-height:1.6;">
+            🇭🇹 Haïti est dans le <strong style="color:var(--accent)">Groupe C</strong> avec le Brésil, le Maroc et l'Écosse.<br><br>
+            C'est la <strong style="color:var(--accent)">2e participation</strong> d'Haïti en Coupe du Monde — après 1974 en Allemagne.
+          </div>
+        </div>
+        <div style="background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:14px;">
+          <div style="font-family:var(--font-ui);font-size:10px;color:var(--text2);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;">Matchs d'Haïti</div>
+          <div id="haitiMatches"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉQUIPES -->
+    <div class="sidebar-section" id="section-equipes">
+      <div class="team-fiche" id="teamFiche">
+        <div class="fiche-back" onclick="showTeamsList()">← Retour aux équipes</div>
+        <div class="fiche-hero">
+          <div class="fiche-flag" id="ficheFlag"></div>
+          <div class="fiche-name" id="ficheName"></div>
+          <div class="fiche-group" id="ficheGroup"></div>
+        </div>
+        <div class="fiche-stats" id="ficheStats"></div>
+        <div class="fiche-titles" id="ficheTitles"></div>
+        <div class="fiche-matches">
+          <div class="fiche-section-title">⚽ Matchs du groupe</div>
+          <div id="ficheMatchesList"></div>
+        </div>
+      </div>
+      <div class="teams-list-view" id="teamsListView">
+        <div class="team-search-wrap" style="position:relative;">
+          <span class="team-search-icon">🔍</span>
+          <input class="team-search" id="teamSearchInput" type="text" placeholder="Chercher une équipe…" oninput="filterTeams()">
+        </div>
+        <div class="teams-list" id="teamsList"></div>
+      </div>
+    </div>
+
+    <!-- PALMARÈS -->
+    <div class="sidebar-section" id="section-palmares">
+      <div class="palmares-list" id="palmaresList"></div>
+    </div>
+
+    <!-- RÉGLAGES -->
+    <div class="sidebar-section" id="section-reglages">
+      <div class="sidebar-settings">
+        <div class="sidebar-settings-title">Apparence</div>
+        <div class="sidebar-setting-row">
+          <span class="sidebar-setting-label">Thème</span>
+          <button class="btn-theme" id="themeBtn2" onclick="toggleTheme()">
+            <span id="themeIcon2">☀️</span>
+            <span id="themeLabel2">Clair</span>
+          </button>
+        </div>
+        <div class="sidebar-setting-row">
+          <span class="sidebar-setting-label">Police</span>
+          <select id="fontSelectSidebar" onchange="setFont(this.value)">
+            <option value="'Bebas Neue', sans-serif">Bebas Neue</option>
+            <option value="'Oswald', sans-serif" selected>Oswald</option>
+            <option value="'Rajdhani', sans-serif">Rajdhani</option>
+            <option value="'Roboto Condensed', sans-serif">Roboto Condensed</option>
+            <option value="'Playfair Display', serif">Playfair Display</option>
+            <option value="'Space Grotesk', sans-serif">Space Grotesk</option>
+          </select>
+        </div>
+        <div class="sidebar-setting-row">
+          <span class="sidebar-setting-label">Couleur accent</span>
+          <input type="color" id="accentPickerSidebar" value="#e8b923" oninput="setAccent(this.value)">
+        </div>
+        <div class="sidebar-setting-row">
+          <span class="sidebar-setting-label">Couleur secondaire</span>
+          <input type="color" id="accentPicker2Sidebar" value="#ff6b35" oninput="setAccent2(this.value)">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Countdown -->
+<div class="countdown-bar">
+  <div class="countdown-inner">
+    <div class="countdown-label">DÉBUT DU TOURNOI DANS</div>
+    <div class="countdown-units">
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-days">--</span>
+        <span class="cd-lbl">Jours</span>
+      </div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-hours">--</span>
+        <span class="cd-lbl">Heures</span>
+      </div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-mins">--</span>
+        <span class="cd-lbl">Minutes</span>
+      </div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit">
+        <span class="cd-num" id="cd-secs">--</span>
+        <span class="cd-lbl">Secondes</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <!-- Stats -->
+  <div class="stats-bar">
+    <div class="stat-card">
+      <div class="stat-num">48</div>
+      <div class="stat-lbl">Équipes</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">104</div>
+      <div class="stat-lbl">Matchs</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">16</div>
+      <div class="stat-lbl">Stades</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">12</div>
+      <div class="stat-lbl">Groupes</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">39</div>
+      <div class="stat-lbl">Jours</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">3</div>
+      <div class="stat-lbl">Pays hôtes</div>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" onclick="showView('calendar', this)">📅 Calendrier</button>
+    <button class="tab" onclick="showView('groups', this)">🏆 Groupes</button>
+    <button class="tab" onclick="showView('knockout', this)">⚡ Phase Finale</button>
+    <button class="tab" onclick="showView('starred', this)">⭐ Mes Favoris</button>
+  </div>
+
+  <!-- CALENDAR VIEW -->
+  <div id="view-calendar">
+    <!-- Filter by group -->
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" onclick="filterGroup('all', this)">Tous</button>
+      <button class="filter-btn" onclick="filterGroup('A', this)" style="--g:#e74c3c">Groupe A</button>
+      <button class="filter-btn" onclick="filterGroup('B', this)" style="--g:#e67e22">Groupe B</button>
+      <button class="filter-btn" onclick="filterGroup('C', this)" style="--g:#f1c40f">Groupe C</button>
+      <button class="filter-btn" onclick="filterGroup('D', this)" style="--g:#2ecc71">Groupe D</button>
+      <button class="filter-btn" onclick="filterGroup('E', this)" style="--g:#1abc9c">Groupe E</button>
+      <button class="filter-btn" onclick="filterGroup('F', this)" style="--g:#3498db">Groupe F</button>
+      <button class="filter-btn" onclick="filterGroup('G', this)" style="--g:#9b59b6">Groupe G</button>
+      <button class="filter-btn" onclick="filterGroup('H', this)" style="--g:#e91e8c">Groupe H</button>
+      <button class="filter-btn" onclick="filterGroup('I', this)" style="--g:#ff5722">Groupe I</button>
+      <button class="filter-btn" onclick="filterGroup('J', this)" style="--g:#4caf50">Groupe J</button>
+      <button class="filter-btn" onclick="filterGroup('K', this)" style="--g:#00bcd4">Groupe K</button>
+      <button class="filter-btn" onclick="filterGroup('L', this)" style="--g:#ff9800">Groupe L</button>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend" id="legendBar"></div>
+
+    <div id="matchesContainer"></div>
+  </div>
+
+  <!-- GROUPS VIEW -->
+  <div id="view-groups">
+    <div class="groups-grid" id="groupsGrid"></div>
+  </div>
+
+  <!-- KNOCKOUT VIEW -->
+  <div id="view-knockout">
+    <div class="bracket-wrap">
+      <div style="font-family:var(--font-body);font-size:14px;color:var(--text2);margin-bottom:20px;">
+        La phase à élimination directe débute le <strong style="color:var(--accent)">30 juin 2026</strong> avec les 32es de finale, jusqu'à la Grande Finale le <strong style="color:var(--accent)">19 juillet</strong> au MetLife Stadium, New York.
+      </div>
+      <div id="bracketContent"></div>
+    </div>
+  </div>
+
+  <!-- STARRED VIEW -->
+  <div id="view-starred">
+    <div style="font-family:var(--font-ui);font-size:13px;color:var(--text2);margin-bottom:16px;">
+      Marquez des matchs avec ⭐ pour les retrouver ici.
+    </div>
+    <div class="matches-grid" id="starredContainer">
+      <div style="color:var(--text2);font-family:var(--font-ui);font-size:13px;grid-column:1/-1;padding:40px;text-align:center;border:2px dashed var(--border);border-radius:12px;">
+        Aucun match favori pour l'instant.<br>Cliquez sur ⭐ sur un match pour l'ajouter ici.
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ─── MODAL SCORE ─── -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOnOverlay(event)">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <div class="modal-matchup">
+        <div class="modal-team">
+          <div class="modal-flag" id="mHomeFlag"></div>
+          <div class="modal-name" id="mHomeName"></div>
+        </div>
+        <div class="modal-vs">VS</div>
+        <div class="modal-team">
+          <div class="modal-flag" id="mAwayFlag"></div>
+          <div class="modal-name" id="mAwayName"></div>
+        </div>
+      </div>
+      <div class="modal-meta" id="mMeta"></div>
+    </div>
+    <div class="modal-body">
+      <!-- Score -->
+      <div class="score-inputs">
+        <div class="score-input-wrap">
+          <span class="score-input-label" id="mHomeLabelScore"></span>
+          <input class="score-input" id="mScoreHome" type="number" min="0" max="30" placeholder="0">
+        </div>
+        <div class="score-dash">–</div>
+        <div class="score-input-wrap">
+          <span class="score-input-label" id="mAwayLabelScore"></span>
+          <input class="score-input" id="mScoreAway" type="number" min="0" max="30" placeholder="0">
+        </div>
+      </div>
+
+      <!-- Scorers -->
+      <div class="scorers-section">
+        <div class="scorers-title">⚽ Buteurs</div>
+        <div id="scorersList"></div>
+        <button class="btn-add-scorer" onclick="addScorerRow()">+ Ajouter un buteur</button>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-clear" onclick="clearScore()" title="Effacer le score">🗑</button>
+      <button class="btn-cancel" onclick="closeModal()">Annuler</button>
+      <button class="btn-save" onclick="saveScore()">✓ Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ─── SCORES DATA ────────────────────────────────────────
+// Format: { matchId: { home: N, away: N, scorers: [{name, team, minute}] } }
+const SCORES = {};
+
+// ─── DATA ───────────────────────────────────────────────
+const GROUP_COLORS = {
+  A:'#e74c3c',B:'#e67e22',C:'#f1c40f',D:'#2ecc71',
+  E:'#1abc9c',F:'#3498db',G:'#9b59b6',H:'#e91e8c',
+  I:'#ff5722',J:'#4caf50',K:'#00bcd4',L:'#ff9800',
+  'KO':'#7c3aed'
+};
+
+const FLAGS = {
+  'Mexique':'🇲🇽','Afrique du Sud':'🇿🇦','Corée du Sud':'🇰🇷','Danemark':'🇩🇰',
+  'Canada':'🇨🇦','Qatar':'🇶🇦','Italie':'🇮🇹','Suisse':'🇨🇭',
+  'Brésil':'🇧🇷','Écosse':'🏴󠁧󠁢󠁳󠁣󠁴󠁿','Maroc':'🇲🇦','Haïti':'🇭🇹',
+  'États-Unis':'🇺🇸','Turquie':'🇹🇷','Paraguay':'🇵🇾','Australie':'🇦🇺',
+  'Allemagne':'🇩🇪','Équateur':'🇪🇨','Côte d\'Ivoire':'🇨🇮','Pérou':'🇵🇪',
+  'Pays-Bas':'🇳🇱','Tunisie':'🇹🇳','Japon':'🇯🇵','Ukraine':'🇺🇦',
+  'Belgique':'🇧🇪','Nouvelle-Zélande':'🇳🇿','Slovaquie':'🇸🇰','Serbie':'🇷🇸',
+  'Espagne':'🇪🇸','Cap-Vert':'🇨🇻','Uruguay':'🇺🇾','Arabie Saoudite':'🇸🇦',
+  'France':'🇫🇷','Indonésie':'🇮🇩','Sénégal':'🇸🇳','Norvège':'🇳🇴',
+  'Argentine':'🇦🇷','Jordanie':'🇯🇴','Algérie':'🇩🇿','Autriche':'🇦🇹',
+  'Portugal':'🇵🇹','Venezuela':'🇻🇪','Colombie':'🇨🇴','Ouzbékistan':'🇺🇿',
+  'Angleterre':'🏴󠁧󠁢󠁥󠁮󠁧󠁿','Panama':'🇵🇦','Croatie':'🇭🇷','Ghana':'🇬🇭',
+  'Curaçao':'🇨🇼','République tchèque':'🇨🇿'
+};
+
+const FEATURED = [
+  'France vs Sénégal','Argentine vs Algérie','Portugal vs Colombie',
+  'Brésil vs Maroc','Espagne vs Uruguay','Pays-Bas vs Japon',
+  'Angleterre vs Croatie','États-Unis vs Turquie','Mexique vs Afrique du Sud'
+];
+
+const MATCHES = [
+  // Groupe A
+  {id:1,group:'A',date:'11 juin',day:'Jeu',home:'Mexique',away:'Afrique du Sud',stadium:'Estadio Azteca',city:'Mexico',featured:true,label:'OUVERTURE'},
+  {id:2,group:'A',date:'11 juin',day:'Jeu',home:'Corée du Sud',away:'Danemark',stadium:'SoFi Stadium',city:'Los Angeles'},
+  {id:3,group:'A',date:'18 juin',day:'Jeu',home:'Mexique',away:'Corée du Sud',stadium:'Estadio Akron',city:'Guadalajara'},
+  {id:4,group:'A',date:'19 juin',day:'Ven',home:'Danemark',away:'Afrique du Sud',stadium:'Mercedes-Benz Stadium',city:'Atlanta'},
+  {id:5,group:'A',date:'25 juin',day:'Jeu',home:'Mexique',away:'Danemark',stadium:'NRG Stadium',city:'Houston'},
+  {id:6,group:'A',date:'25 juin',day:'Jeu',home:'Afrique du Sud',away:'Corée du Sud',stadium:'Estadio Akron',city:'Guadalajara'},
+  // Groupe B
+  {id:7,group:'B',date:'12 juin',day:'Ven',home:'Canada',away:'Qatar',stadium:'BMO Field',city:'Toronto'},
+  {id:8,group:'B',date:'12 juin',day:'Ven',home:'Italie',away:'Suisse',stadium:'MetLife Stadium',city:'New York'},
+  {id:9,group:'B',date:'19 juin',day:'Ven',home:'Canada',away:'Italie',stadium:'Gillette Stadium',city:'Boston'},
+  {id:10,group:'B',date:'20 juin',day:'Sam',home:'Suisse',away:'Qatar',stadium:'Lincoln Financial Field',city:'Philadelphie'},
+  {id:11,group:'B',date:'25 juin',day:'Jeu',home:'Canada',away:'Suisse',stadium:'AT&T Stadium',city:'Dallas'},
+  {id:12,group:'B',date:'25 juin',day:'Jeu',home:'Qatar',away:'Italie',stadium:'Levi\'s Stadium',city:'San Francisco'},
+  // Groupe C
+  {id:13,group:'C',date:'12 juin',day:'Ven',home:'Brésil',away:'Écosse',stadium:'AT&T Stadium',city:'Dallas',featured:false},
+  {id:14,group:'C',date:'12 juin',day:'Ven',home:'Maroc',away:'Haïti',stadium:'Hard Rock Stadium',city:'Miami'},
+  {id:15,group:'C',date:'19 juin',day:'Ven',home:'Brésil',away:'Maroc',stadium:'Lumen Field',city:'Seattle',featured:true},
+  {id:16,group:'C',date:'19 juin',day:'Ven',home:'Écosse',away:'Haïti',stadium:'BC Place',city:'Vancouver'},
+  {id:17,group:'C',date:'25 juin',day:'Jeu',home:'Brésil',away:'Haïti',stadium:'Hard Rock Stadium',city:'Miami'},
+  {id:18,group:'C',date:'25 juin',day:'Jeu',home:'Écosse',away:'Maroc',stadium:'AT&T Stadium',city:'Dallas'},
+  // Groupe D
+  {id:19,group:'D',date:'13 juin',day:'Sam',home:'États-Unis',away:'Turquie',stadium:'MetLife Stadium',city:'New York',featured:true},
+  {id:20,group:'D',date:'13 juin',day:'Sam',home:'Paraguay',away:'Australie',stadium:'NRG Stadium',city:'Houston'},
+  {id:21,group:'D',date:'20 juin',day:'Sam',home:'États-Unis',away:'Paraguay',stadium:'SoFi Stadium',city:'Los Angeles'},
+  {id:22,group:'D',date:'20 juin',day:'Sam',home:'Australie',away:'Turquie',stadium:'Estadio BBVA',city:'Monterrey'},
+  {id:23,group:'D',date:'26 juin',day:'Ven',home:'États-Unis',away:'Australie',stadium:'Levi\'s Stadium',city:'San Francisco'},
+  {id:24,group:'D',date:'26 juin',day:'Ven',home:'Turquie',away:'Paraguay',stadium:'MetLife Stadium',city:'New York'},
+  // Groupe E
+  {id:25,group:'E',date:'13 juin',day:'Sam',home:'Allemagne',away:'Équateur',stadium:'Lincoln Financial Field',city:'Philadelphie'},
+  {id:26,group:'E',date:'14 juin',day:'Dim',home:'Côte d\'Ivoire',away:'Pérou',stadium:'BC Place',city:'Vancouver'},
+  {id:27,group:'E',date:'20 juin',day:'Sam',home:'Allemagne',away:'Côte d\'Ivoire',stadium:'NRG Stadium',city:'Houston'},
+  {id:28,group:'E',date:'20 juin',day:'Sam',home:'Pérou',away:'Équateur',stadium:'BMO Field',city:'Toronto'},
+  {id:29,group:'E',date:'26 juin',day:'Ven',home:'Allemagne',away:'Pérou',stadium:'Mercedes-Benz Stadium',city:'Atlanta'},
+  {id:30,group:'E',date:'26 juin',day:'Ven',home:'Équateur',away:'Côte d\'Ivoire',stadium:'Lincoln Financial Field',city:'Philadelphie'},
+  // Groupe F
+  {id:31,group:'F',date:'14 juin',day:'Dim',home:'Pays-Bas',away:'Tunisie',stadium:'Mercedes-Benz Stadium',city:'Atlanta'},
+  {id:32,group:'F',date:'14 juin',day:'Dim',home:'Japon',away:'Ukraine',stadium:'Lumen Field',city:'Seattle'},
+  {id:33,group:'F',date:'21 juin',day:'Dim',home:'Pays-Bas',away:'Japon',stadium:'SoFi Stadium',city:'Los Angeles',featured:true},
+  {id:34,group:'F',date:'21 juin',day:'Dim',home:'Ukraine',away:'Tunisie',stadium:'Estadio Azteca',city:'Mexico'},
+  {id:35,group:'F',date:'26 juin',day:'Ven',home:'Pays-Bas',away:'Ukraine',stadium:'Levi\'s Stadium',city:'San Francisco'},
+  {id:36,group:'F',date:'26 juin',day:'Ven',home:'Tunisie',away:'Japon',stadium:'NRG Stadium',city:'Houston'},
+  // Groupe G
+  {id:37,group:'G',date:'14 juin',day:'Dim',home:'Belgique',away:'Nouvelle-Zélande',stadium:'Gillette Stadium',city:'Boston'},
+  {id:38,group:'G',date:'15 juin',day:'Lun',home:'Slovaquie',away:'Serbie',stadium:'AT&T Stadium',city:'Dallas'},
+  {id:39,group:'G',date:'21 juin',day:'Dim',home:'Belgique',away:'Slovaquie',stadium:'BMO Field',city:'Toronto'},
+  {id:40,group:'G',date:'21 juin',day:'Dim',home:'Serbie',away:'Nouvelle-Zélande',stadium:'Hard Rock Stadium',city:'Miami'},
+  {id:41,group:'G',date:'26 juin',day:'Ven',home:'Belgique',away:'Serbie',stadium:'Lincoln Financial Field',city:'Philadelphie'},
+  {id:42,group:'G',date:'26 juin',day:'Ven',home:'Nouvelle-Zélande',away:'Slovaquie',stadium:'Estadio Akron',city:'Guadalajara'},
+  // Groupe H
+  {id:43,group:'H',date:'15 juin',day:'Lun',home:'Espagne',away:'Cap-Vert',stadium:'Levi\'s Stadium',city:'San Francisco'},
+  {id:44,group:'H',date:'15 juin',day:'Lun',home:'Uruguay',away:'Arabie Saoudite',stadium:'Estadio BBVA',city:'Monterrey'},
+  {id:45,group:'H',date:'21 juin',day:'Dim',home:'Espagne',away:'Uruguay',stadium:'Hard Rock Stadium',city:'Miami',featured:true},
+  {id:46,group:'H',date:'21 juin',day:'Dim',home:'Arabie Saoudite',away:'Cap-Vert',stadium:'BC Place',city:'Vancouver'},
+  {id:47,group:'H',date:'26 juin',day:'Ven',home:'Espagne',away:'Arabie Saoudite',stadium:'MetLife Stadium',city:'New York'},
+  {id:48,group:'H',date:'26 juin',day:'Ven',home:'Cap-Vert',away:'Uruguay',stadium:'Lumen Field',city:'Seattle'},
+  // Groupe I
+  {id:49,group:'I',date:'15 juin',day:'Lun',home:'France',away:'Indonésie',stadium:'AT&T Stadium',city:'Dallas'},
+  {id:50,group:'I',date:'15 juin',day:'Lun',home:'Sénégal',away:'Norvège',stadium:'Hard Rock Stadium',city:'Miami'},
+  {id:51,group:'I',date:'22 juin',day:'Lun',home:'France',away:'Sénégal',stadium:'Mercedes-Benz Stadium',city:'Atlanta',featured:true},
+  {id:52,group:'I',date:'22 juin',day:'Lun',home:'Norvège',away:'Indonésie',stadium:'Estadio BBVA',city:'Monterrey'},
+  {id:53,group:'I',date:'27 juin',day:'Sam',home:'France',away:'Norvège',stadium:'SoFi Stadium',city:'Los Angeles'},
+  {id:54,group:'I',date:'27 juin',day:'Sam',home:'Indonésie',away:'Sénégal',stadium:'Gillette Stadium',city:'Boston'},
+  // Groupe J
+  {id:55,group:'J',date:'16 juin',day:'Mar',home:'Argentine',away:'Jordanie',stadium:'NRG Stadium',city:'Houston'},
+  {id:56,group:'J',date:'16 juin',day:'Mar',home:'Algérie',away:'Autriche',stadium:'BC Place',city:'Vancouver'},
+  {id:57,group:'J',date:'22 juin',day:'Lun',home:'Argentine',away:'Algérie',stadium:'Estadio Azteca',city:'Mexico',featured:true},
+  {id:58,group:'J',date:'22 juin',day:'Lun',home:'Autriche',away:'Jordanie',stadium:'Estadio Akron',city:'Guadalajara'},
+  {id:59,group:'J',date:'27 juin',day:'Sam',home:'Argentine',away:'Autriche',stadium:'AT&T Stadium',city:'Dallas'},
+  {id:60,group:'J',date:'27 juin',day:'Sam',home:'Jordanie',away:'Algérie',stadium:'BMO Field',city:'Toronto'},
+  // Groupe K
+  {id:61,group:'K',date:'16 juin',day:'Mar',home:'Portugal',away:'Venezuela',stadium:'MetLife Stadium',city:'New York'},
+  {id:62,group:'K',date:'17 juin',day:'Mer',home:'Colombie',away:'Ouzbékistan',stadium:'Estadio Akron',city:'Guadalajara'},
+  {id:63,group:'K',date:'22 juin',day:'Lun',home:'Portugal',away:'Colombie',stadium:'Lincoln Financial Field',city:'Philadelphie',featured:true},
+  {id:64,group:'K',date:'22 juin',day:'Lun',home:'Ouzbékistan',away:'Venezuela',stadium:'NRG Stadium',city:'Houston'},
+  {id:65,group:'K',date:'27 juin',day:'Sam',home:'Portugal',away:'Ouzbékistan',stadium:'Hard Rock Stadium',city:'Miami'},
+  {id:66,group:'K',date:'27 juin',day:'Sam',home:'Venezuela',away:'Colombie',stadium:'BC Place',city:'Vancouver'},
+  // Groupe L
+  {id:67,group:'L',date:'17 juin',day:'Mer',home:'Angleterre',away:'Panama',stadium:'SoFi Stadium',city:'Los Angeles'},
+  {id:68,group:'L',date:'17 juin',day:'Mer',home:'Croatie',away:'Ghana',stadium:'Mercedes-Benz Stadium',city:'Atlanta'},
+  {id:69,group:'L',date:'23 juin',day:'Mar',home:'Angleterre',away:'Croatie',stadium:'Gillette Stadium',city:'Boston',featured:true},
+  {id:70,group:'L',date:'23 juin',day:'Mar',home:'Ghana',away:'Panama',stadium:'Levi\'s Stadium',city:'San Francisco'},
+  {id:71,group:'L',date:'27 juin',day:'Sam',home:'Angleterre',away:'Ghana',stadium:'BMO Field',city:'Toronto'},
+  {id:72,group:'L',date:'27 juin',day:'Sam',home:'Panama',away:'Croatie',stadium:'Estadio BBVA',city:'Monterrey'},
+];
+
+const KNOCKOUT_ROUNDS = [
+  {round:'32es de finale',dates:'30 juin – 2 juillet',matches:['1er Gr.A vs 3e Gr.B/C/E/H/I','1er Gr.L vs 3e Gr.E/H/I/J/K','1er Gr.D vs 3e Gr.B/E/F/I/J','1er Gr.G vs 3e Gr.A/E/H/I/J','2e Gr.K vs 2e Gr.L','1er Gr.H vs 2e Gr.J','1er Gr.B vs 3e Gr.E/F/G/I/J','1er Gr.J vs 2e Gr.H']},
+  {round:'8es de finale',dates:'4 – 6 juillet',matches:['M73 vs M75','M74 vs M77','M76 vs M78','M79 vs M80','M81 vs M82','M83 vs M84','M85 vs M86','M87 vs M88']},
+  {round:'Quarts de finale',dates:'9 – 11 juillet',matches:['Vainqueur M89 vs M90','Vainqueur M91 vs M92','Vainqueur M93 vs M94','Vainqueur M95 vs M96']},
+  {round:'Demi-finales',dates:'14 – 15 juillet',matches:['Demi-finale 1 – AT&T Dallas','Demi-finale 2 – SoFi Los Angeles']},
+  {round:'3e place',dates:'18 juillet',matches:['Hard Rock Stadium, Miami']},
+  {round:'🏆 FINALE',dates:'19 juillet',matches:['MetLife Stadium, New York']},
+];
+
+const GROUPS_DATA = {
+  A:{teams:['Mexique','Corée du Sud','Danemark','Afrique du Sud']},
+  B:{teams:['Canada','Italie','Suisse','Qatar']},
+  C:{teams:['Brésil','Maroc','Écosse','Haïti']},
+  D:{teams:['États-Unis','Turquie','Paraguay','Australie']},
+  E:{teams:['Allemagne','Côte d\'Ivoire','Équateur','Pérou']},
+  F:{teams:['Pays-Bas','Japon','Ukraine','Tunisie']},
+  G:{teams:['Belgique','Slovaquie','Serbie','Nouvelle-Zélande']},
+  H:{teams:['Espagne','Uruguay','Arabie Saoudite','Cap-Vert']},
+  I:{teams:['France','Sénégal','Norvège','Indonésie']},
+  J:{teams:['Argentine','Algérie','Autriche','Jordanie']},
+  K:{teams:['Portugal','Colombie','Venezuela','Ouzbékistan']},
+  L:{teams:['Angleterre','Croatie','Ghana','Panama']},
+};
+
+// ─── PERSISTENCE ────────────────────────────────────────
+const LS_KEY = 'cdm2026';
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(LS_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch(e) { return {}; }
+}
+
+function saveState(patch) {
+  try {
+    const current = loadState();
+    localStorage.setItem(LS_KEY, JSON.stringify(Object.assign(current, patch)));
+  } catch(e) {}
+}
+
+const _state = loadState();
+
+// ─── STATE ──────────────────────────────────────────────
+let starred     = _state.starred     || [];
+let currentGroup = 'all';
+let currentSearch = '';
+let isDark      = _state.isDark !== undefined ? _state.isDark : true;
+
+// Restore scores from localStorage into the mutable SCORES object
+if (_state.scores) Object.assign(SCORES, _state.scores);
+
+// ─── RENDER ─────────────────────────────────────────────
+function getFlag(name) { return FLAGS[name] || '🏴'; }
+
+function renderMatchCard(m, container) {
+  const isStarred = starred.includes(m.id);
+  const color = GROUP_COLORS[m.group] || GROUP_COLORS.KO;
+  const isFeat = m.featured || FEATURED.some(f => f.includes(m.home.split(' ')[0]) || f.includes(m.away.split(' ')[0]));
+  const score = SCORES[m.id];
+  const div = document.createElement('div');
+  div.className = 'match-card' + (score ? ' has-score' : '');
+  div.dataset.id = m.id;
+  div.dataset.group = m.group;
+  div.dataset.text = (m.home + ' ' + m.away + ' ' + m.stadium + ' ' + m.city + ' ' + m.date).toLowerCase();
+  div.style.setProperty('--group-color', color);
+
+  // Score HTML
+  let scoreHTML = '';
+  if (score && (score.home !== null && score.home !== undefined && score.home !== '')) {
+    const scorersText = score.scorers && score.scorers.length
+      ? score.scorers.map(s => `${s.name}${s.minute ? ' ' + s.minute + "'" : ''}`).join(' · ')
+      : '';
+    scoreHTML = `
+      <div class="score-badge">
+        <span class="score-num">${score.home}</span>
+        <span class="score-sep">–</span>
+        <span class="score-num">${score.away}</span>
+      </div>
+      ${scorersText ? `<div class="score-scorers">${scorersText}</div>` : ''}
+      <div class="edit-hint">✏ modifier</div>
+    `;
+  }
+
+  div.innerHTML = `
+    ${isFeat ? `<div class="featured-badge">🔥 Choc</div>` : ''}
+    <div class="match-meta">
+      <span class="match-group">${m.label || 'GROUPE ' + m.group}</span>
+      <span class="match-date">📅 ${m.date} · ${m.day || ''}</span>
+    </div>
+    <div class="match-teams">
+      <div class="team">
+        <div class="team-flag">${getFlag(m.home)}</div>
+        <div class="team-name">${m.home}</div>
+      </div>
+      <div class="vs-badge">${score && score.home !== null && score.home !== undefined && score.home !== '' ? '' : 'VS'}</div>
+      <div class="team">
+        <div class="team-flag">${getFlag(m.away)}</div>
+        <div class="team-name">${m.away}</div>
+      </div>
+    </div>
+    ${scoreHTML}
+    <div class="match-info">
+      <div class="match-stadium">
+        <span class="match-stadium-icon">🏟️</span>
+        <span>${m.stadium}, ${m.city}</span>
+      </div>
+      <button class="match-star ${isStarred ? 'starred' : ''}" onclick="event.stopPropagation(); toggleStar(${m.id}, this)">
+        ${isStarred ? '⭐' : '☆'}
+      </button>
+    </div>
+  `;
+
+  div.addEventListener('click', () => openModal(m.id));
+  container.appendChild(div);
+}
+
+function renderCalendar() {
+  const cont = document.getElementById('matchesContainer');
+  cont.innerHTML = '';
+  // Group by date
+  const byDate = {};
+  MATCHES.forEach(m => {
+    if (!byDate[m.date]) byDate[m.date] = [];
+    byDate[m.date].push(m);
+  });
+  Object.entries(byDate).forEach(([date, ms]) => {
+    const section = document.createElement('div');
+    section.className = 'phase-section';
+    section.innerHTML = `<div class="phase-title">${date} 2026</div>`;
+    const grid = document.createElement('div');
+    grid.className = 'matches-grid';
+    ms.forEach(m => renderMatchCard(m, grid));
+    section.appendChild(grid);
+    cont.appendChild(section);
+  });
+  applyFilters();
+}
+
+function renderGroups() {
+  const grid = document.getElementById('groupsGrid');
+  grid.innerHTML = '';
+  Object.entries(GROUPS_DATA).forEach(([letter, data]) => {
+    const color = GROUP_COLORS[letter];
+    const div = document.createElement('div');
+    div.className = 'group-card';
+    div.innerHTML = `
+      <div class="group-card-header" style="background:${color}">
+        GROUPE ${letter}
+        <span>4 équipes</span>
+      </div>
+      <div class="group-teams-list">
+        ${data.teams.map((t,i) => `
+          <div class="group-team-row">
+            <div class="group-team-flag">${getFlag(t)}</div>
+            <div class="group-team-name">${t}</div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+    grid.appendChild(div);
+  });
+}
+
+function renderBracket() {
+  const cont = document.getElementById('bracketContent');
+  cont.innerHTML = '';
+  const grid = document.createElement('div');
+  grid.className = 'bracket-grid';
+  KNOCKOUT_ROUNDS.forEach(r => {
+    const col = document.createElement('div');
+    col.className = 'bracket-round';
+    col.innerHTML = `
+      <div class="bracket-round-title">${r.round}<br><span style="font-family:var(--font-ui);font-size:10px;font-weight:400;color:var(--text2);letter-spacing:1px;">${r.dates}</span></div>
+      ${r.matches.map(m => `
+        <div class="bracket-match">
+          <div class="bracket-team" style="color:var(--text)">
+            <span class="bracket-team-flag">⚽</span>
+            <span>${m}</span>
+          </div>
+        </div>
+      `).join('')}
+    `;
+    grid.appendChild(col);
+  });
+  cont.appendChild(grid);
+}
+
+function renderLegend() {
+  const bar = document.getElementById('legendBar');
+  bar.innerHTML = Object.entries(GROUP_COLORS).filter(([k]) => k !== 'KO').map(([letter, color]) =>
+    `<div class="legend-item"><div class="legend-dot" style="background:${color}"></div>Groupe ${letter}</div>`
+  ).join('');
+}
+
+function renderStarred() {
+  const cont = document.getElementById('starredContainer');
+  cont.innerHTML = '';
+  const starredMatches = MATCHES.filter(m => starred.includes(m.id));
+  if (!starredMatches.length) {
+    cont.innerHTML = '<div style="color:var(--text2);font-family:var(--font-ui);font-size:13px;grid-column:1/-1;padding:40px;text-align:center;border:2px dashed var(--border);border-radius:12px;">Aucun match favori.<br>Cliquez sur ☆ sur un match pour l\'ajouter ici.</div>';
+    return;
+  }
+  starredMatches.forEach(m => renderMatchCard(m, cont));
+}
+
+// ─── FILTERS ────────────────────────────────────────────
+function applyFilters() {
+  const cards = document.querySelectorAll('#matchesContainer .match-card');
+  cards.forEach(card => {
+    const group = card.dataset.group;
+    const text = card.dataset.text || '';
+    const groupOk = currentGroup === 'all' || group === currentGroup;
+    const searchOk = !currentSearch || text.includes(currentSearch.toLowerCase());
+    card.closest('.match-card').style.display = (groupOk && searchOk) ? '' : 'none';
+  });
+  // Hide empty sections
+  document.querySelectorAll('#matchesContainer .phase-section').forEach(sec => {
+    const visible = [...sec.querySelectorAll('.match-card')].some(c => c.style.display !== 'none');
+    sec.style.display = visible ? '' : 'none';
+  });
+}
+
+function filterGroup(group, btn) {
+  currentGroup = group;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  if (group !== 'all') {
+    const color = GROUP_COLORS[group];
+    btn.style.background = color;
+    btn.style.color = '#fff';
+  } else {
+    btn.style.background = '';
+    btn.style.color = '';
+  }
+  applyFilters();
+}
+
+function filterSearch() {
+  currentSearch = document.getElementById('searchInput').value;
+  applyFilters();
+}
+
+// ─── STAR ───────────────────────────────────────────────
+function toggleStar(id, btn) {
+  if (starred.includes(id)) {
+    starred = starred.filter(s => s !== id);
+    btn.classList.remove('starred');
+    btn.textContent = '☆';
+  } else {
+    starred.push(id);
+    btn.classList.add('starred');
+    btn.textContent = '⭐';
+  }
+  // favoris en mémoire (pas de localStorage pour compatibilité fichier local)
+  saveState({ starred });
+}
+
+// ─── VIEWS ──────────────────────────────────────────────
+function showView(view, btn) {
+  ['calendar','groups','knockout','starred'].forEach(v => {
+    const el = document.getElementById('view-' + v);
+    if (el) el.style.display = 'none';
+  });
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const el = document.getElementById('view-' + view);
+  if (el) el.style.display = 'block';
+  if (view === 'starred') renderStarred();
+}
+
+// ─── CUSTOMIZATION ──────────────────────────────────────
+function setFont(font) {
+  document.body.style.fontFamily = font;
+  saveState({ font });
+}
+
+function setAccent(color) {
+  document.documentElement.style.setProperty('--accent', color);
+  document.querySelector('.countdown-bar').style.background = `linear-gradient(135deg, ${color} 0%, var(--accent2) 100%)`;
+  saveState({ accent: color });
+}
+
+function setAccent2(color) {
+  document.documentElement.style.setProperty('--accent2', color);
+  saveState({ accent2: color });
+}
+
+function toggleTheme() {
+  isDark = !isDark;
+  document.body.classList.toggle('theme-light', !isDark);
+  const icon = isDark ? '☀️' : '🌙';
+  const label = isDark ? 'Clair' : 'Sombre';
+  document.getElementById('themeIcon').textContent = icon;
+  document.getElementById('themeLabel').textContent = label;
+  const i2 = document.getElementById('themeIcon2');
+  const l2 = document.getElementById('themeLabel2');
+  if (i2) i2.textContent = icon;
+  if (l2) l2.textContent = label;
+  saveState({ isDark });
+}
+
+// ─── COUNTDOWN ──────────────────────────────────────────
+function updateCountdown() {
+  const target = new Date('2026-06-12T03:00:00Z'); // 11 juin 21h Mexico City = 12 juin 03h UTC
+  const now = new Date();
+  const diff = target - now;
+  if (diff <= 0) {
+    document.getElementById('cd-days').textContent = '🏆';
+    document.getElementById('cd-hours').textContent = '';
+    document.getElementById('cd-mins').textContent = '';
+    document.getElementById('cd-secs').textContent = '';
+    return;
+  }
+  const d = Math.floor(diff / 86400000);
+  const h = Math.floor((diff % 86400000) / 3600000);
+  const m = Math.floor((diff % 3600000) / 60000);
+  const s = Math.floor((diff % 60000) / 1000);
+  document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+  document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+  document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+  document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+}
+
+// ─── MODAL ──────────────────────────────────────────────
+let currentModalId = null;
+
+function openModal(matchId) {
+  const m = MATCHES.find(x => x.id === matchId);
+  if (!m) return;
+  currentModalId = matchId;
+
+  document.getElementById('mHomeFlag').textContent = getFlag(m.home);
+  document.getElementById('mAwayFlag').textContent = getFlag(m.away);
+  document.getElementById('mHomeName').textContent = m.home;
+  document.getElementById('mAwayName').textContent = m.away;
+  document.getElementById('mHomeLabelScore').textContent = m.home.substring(0, 8).toUpperCase();
+  document.getElementById('mAwayLabelScore').textContent = m.away.substring(0, 8).toUpperCase();
+  document.getElementById('mMeta').textContent = `📅 ${m.date} · 🏟️ ${m.stadium}, ${m.city}`;
+
+  const score = SCORES[matchId];
+  document.getElementById('mScoreHome').value = score ? score.home : '';
+  document.getElementById('mScoreAway').value = score ? score.away : '';
+
+  // Render scorers
+  const list = document.getElementById('scorersList');
+  list.innerHTML = '';
+  if (score && score.scorers && score.scorers.length) {
+    score.scorers.forEach(s => addScorerRow(s));
+  }
+
+  document.getElementById('modalOverlay').classList.add('open');
+  document.getElementById('mScoreHome').focus();
+}
+
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('open');
+  currentModalId = null;
+}
+
+function closeModalOnOverlay(e) {
+  if (e.target === document.getElementById('modalOverlay')) closeModal();
+}
+
+function addScorerRow(data) {
+  const m = MATCHES.find(x => x.id === currentModalId);
+  if (!m) return;
+  const list = document.getElementById('scorersList');
+  const row = document.createElement('div');
+  row.className = 'scorer-row';
+  row.innerHTML = `
+    <select class="scorer-select">
+      <option value="">-- Équipe --</option>
+      <option value="${m.home}" ${data && data.team === m.home ? 'selected' : ''}>${getFlag(m.home)} ${m.home}</option>
+      <option value="${m.away}" ${data && data.team === m.away ? 'selected' : ''}>${getFlag(m.away)} ${m.away}</option>
+    </select>
+    <input class="scorer-min" type="text" placeholder="Nom" style="flex:2;width:auto;" value="${data ? data.name : ''}">
+    <input class="scorer-min" type="number" placeholder="min" min="1" max="120" value="${data ? data.minute : ''}">
+    <button class="scorer-del" onclick="this.closest('.scorer-row').remove()">×</button>
+  `;
+  list.appendChild(row);
+}
+
+function saveScore() {
+  if (currentModalId === null) return;
+  const homeVal = document.getElementById('mScoreHome').value;
+  const awayVal = document.getElementById('mScoreAway').value;
+
+  const scorers = [];
+  document.querySelectorAll('#scorersList .scorer-row').forEach(row => {
+    const inputs = row.querySelectorAll('input');
+    const team = row.querySelector('select').value;
+    const name = inputs[0].value.trim();
+    const minute = inputs[1].value.trim();
+    if (name) scorers.push({ team, name, minute });
+  });
+
+  if (homeVal !== '' && awayVal !== '') {
+    SCORES[currentModalId] = {
+      home: parseInt(homeVal),
+      away: parseInt(awayVal),
+      scorers
+    };
+  }
+  saveState({ scores: SCORES });
+
+  // Re-render the affected card
+  const m = MATCHES.find(x => x.id === currentModalId);
+  const oldCard = document.querySelector(`.match-card[data-id="${currentModalId}"]`);
+  if (oldCard) {
+    const parent = oldCard.parentNode;
+    oldCard.remove();
+    const tmp = document.createElement('div');
+    renderMatchCard(m, tmp);
+    parent.appendChild(tmp.firstChild);
+    applyFilters();
+  }
+  // Also re-render starred view if open
+  if (document.getElementById('view-starred').style.display !== 'none') {
+    renderStarred();
+  }
+  renderHaitiMatches();
+
+  closeModal();
+}
+
+function clearScore() {
+  if (currentModalId === null) return;
+  delete SCORES[currentModalId];
+  saveState({ scores: SCORES });
+  document.getElementById('mScoreHome').value = '';
+  document.getElementById('mScoreAway').value = '';
+  document.getElementById('scorersList').innerHTML = '';
+
+  // Re-render card
+  const m = MATCHES.find(x => x.id === currentModalId);
+  const oldCard = document.querySelector(`.match-card[data-id="${currentModalId}"]`);
+  if (oldCard) {
+    const parent = oldCard.parentNode;
+    oldCard.remove();
+    const tmp = document.createElement('div');
+    renderMatchCard(m, tmp);
+    parent.appendChild(tmp.firstChild);
+    applyFilters();
+  }
+  if (document.getElementById('view-starred').style.display !== 'none') renderStarred();
+  closeModal();
+}
+
+// ─── TEAM DATA ───────────────────────────────────────────
+const TEAM_DATA = {
+  'Mexique':        { participations:17, meilleur:'Quarts (1970,1986)', titres:[] },
+  'Afrique du Sud': { participations:3,  meilleur:'1er tour (2010)', titres:[] },
+  'Corée du Sud':   { participations:11, meilleur:'4e place (2002)', titres:[] },
+  'Danemark':       { participations:6,  meilleur:'Quarts (1998)', titres:[] },
+  'Canada':         { participations:2,  meilleur:'1er tour (1986)', titres:[] },
+  'Qatar':          { participations:2,  meilleur:'1er tour (2022)', titres:[] },
+  'Italie':         { participations:18, meilleur:'Vainqueur', titres:[1934,1938,1982,2006] },
+  'Suisse':         { participations:12, meilleur:'Quarts (1934,1938,1954)', titres:[] },
+  'Brésil':         { participations:22, meilleur:'Vainqueur', titres:[1958,1962,1970,1994,2002] },
+  'Écosse':         { participations:8,  meilleur:'1er tour', titres:[] },
+  'Maroc':          { participations:7,  meilleur:'4e place (2022)', titres:[] },
+  'Haïti':          { participations:2,  meilleur:'1er tour (1974)', titres:[] },
+  'États-Unis':     { participations:11, meilleur:'3e place (1930)', titres:[] },
+  'Turquie':        { participations:3,  meilleur:'3e place (2002)', titres:[] },
+  'Paraguay':       { participations:9,  meilleur:'Quarts (1954,2010)', titres:[] },
+  'Australie':      { participations:6,  meilleur:'Quarts (2006)', titres:[] },
+  'Allemagne':      { participations:20, meilleur:'Vainqueur', titres:[1954,1974,1990,2014] },
+  'Équateur':       { participations:4,  meilleur:'Huitièmes (2006)', titres:[] },
+  "Côte d'Ivoire":  { participations:3,  meilleur:'1er tour', titres:[] },
+  'Pérou':          { participations:5,  meilleur:'4e place (1975 CA)', titres:[] },
+  'Pays-Bas':       { participations:11, meilleur:'Finaliste (1974,1978,2010)', titres:[] },
+  'Tunisie':        { participations:6,  meilleur:'1er tour', titres:[] },
+  'Japon':          { participations:8,  meilleur:'Huitièmes (2002,2010,2018,2022)', titres:[] },
+  'Ukraine':        { participations:3,  meilleur:'Quarts (2006)', titres:[] },
+  'Belgique':       { participations:14, meilleur:'3e place (2018)', titres:[] },
+  'Nouvelle-Zélande':{ participations:3, meilleur:'1er tour', titres:[] },
+  'Slovaquie':      { participations:2,  meilleur:'Huitièmes (2010)', titres:[] },
+  'Serbie':         { participations:13, meilleur:'Finaliste (1954,1962 Yougoslavie)', titres:[] },
+  'Espagne':        { participations:16, meilleur:'Vainqueur', titres:[2010] },
+  'Cap-Vert':       { participations:1,  meilleur:'Première participation', titres:[] },
+  'Uruguay':        { participations:14, meilleur:'Vainqueur', titres:[1930,1950] },
+  'Arabie Saoudite':{ participations:7,  meilleur:'Huitièmes (1994)', titres:[] },
+  'France':         { participations:16, meilleur:'Vainqueur', titres:[1998,2018] },
+  'Indonésie':      { participations:1,  meilleur:'1er tour (1938 Indes néerl.)', titres:[] },
+  'Sénégal':        { participations:3,  meilleur:'Quarts (2002)', titres:[] },
+  'Norvège':        { participations:3,  meilleur:'Quarts (1938)', titres:[] },
+  'Argentine':      { participations:19, meilleur:'Vainqueur', titres:[1978,1986,2022] },
+  'Jordanie':       { participations:1,  meilleur:'Première participation', titres:[] },
+  'Algérie':        { participations:5,  meilleur:'Huitièmes (2014)', titres:[] },
+  'Autriche':       { participations:8,  meilleur:'3e place (1954)', titres:[] },
+  'Portugal':       { participations:9,  meilleur:'3e place (1966)', titres:[] },
+  'Venezuela':      { participations:1,  meilleur:'Première participation', titres:[] },
+  'Colombie':       { participations:7,  meilleur:'Quarts (2014)', titres:[] },
+  'Ouzbékistan':    { participations:1,  meilleur:'Première participation', titres:[] },
+  'Angleterre':     { participations:17, meilleur:'Vainqueur', titres:[1966] },
+  'Panama':         { participations:2,  meilleur:'1er tour (2018)', titres:[] },
+  'Croatie':        { participations:7,  meilleur:'Finaliste (2018)', titres:[] },
+  'Ghana':          { participations:4,  meilleur:'Quarts (2010)', titres:[] },
+};
+
+const PALMARES = [
+  { year:2022, winner:'Argentine',   flag:'🇦🇷', host:'Qatar',       score:'3-3 (4-2 tab)' },
+  { year:2018, winner:'France',      flag:'🇫🇷', host:'Russie',      score:'4-2' },
+  { year:2014, winner:'Allemagne',   flag:'🇩🇪', host:'Brésil',      score:'1-0 a.p.' },
+  { year:2010, winner:'Espagne',     flag:'🇪🇸', host:'Afrique du Sud', score:'1-0 a.p.' },
+  { year:2006, winner:'Italie',      flag:'🇮🇹', host:'Allemagne',   score:'1-1 (5-3 tab)' },
+  { year:2002, winner:'Brésil',      flag:'🇧🇷', host:'Corée/Japon', score:'2-0' },
+  { year:1998, winner:'France',      flag:'🇫🇷', host:'France',      score:'3-0' },
+  { year:1994, winner:'Brésil',      flag:'🇧🇷', host:'États-Unis',  score:'0-0 (3-2 tab)' },
+  { year:1990, winner:'Allemagne',   flag:'🇩🇪', host:'Italie',      score:'1-0' },
+  { year:1986, winner:'Argentine',   flag:'🇦🇷', host:'Mexique',     score:'3-2' },
+  { year:1982, winner:'Italie',      flag:'🇮🇹', host:'Espagne',     score:'3-1' },
+  { year:1978, winner:'Argentine',   flag:'🇦🇷', host:'Argentine',   score:'3-1 a.p.' },
+  { year:1974, winner:'Allemagne',   flag:'🇩🇪', host:'Allemagne',   score:'2-1' },
+  { year:1970, winner:'Brésil',      flag:'🇧🇷', host:'Mexique',     score:'4-1' },
+  { year:1966, winner:'Angleterre',  flag:'🏴󠁧󠁢󠁥󠁮󠁧󠁿', host:'Angleterre',  score:'4-2 a.p.' },
+  { year:1962, winner:'Brésil',      flag:'🇧🇷', host:'Chili',       score:'3-1' },
+  { year:1958, winner:'Brésil',      flag:'🇧🇷', host:'Suède',       score:'5-2' },
+  { year:1954, winner:'Allemagne',   flag:'🇩🇪', host:'Suisse',      score:'3-2' },
+  { year:1950, winner:'Uruguay',     flag:'🇺🇾', host:'Brésil',      score:'2-1' },
+  { year:1938, winner:'Italie',      flag:'🇮🇹', host:'France',      score:'4-2 a.p.' },
+  { year:1934, winner:'Italie',      flag:'🇮🇹', host:'Italie',      score:'2-1 a.p.' },
+  { year:1930, winner:'Uruguay',     flag:'🇺🇾', host:'Uruguay',     score:'4-2' },
+];
+
+// ─── SIDEBAR LOGIC ───────────────────────────────────────
+function openSidebar() {
+  document.getElementById('sidebar').classList.add('open');
+  document.getElementById('sidebarOverlay').classList.add('open');
+}
+function closeSidebar() {
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('sidebarOverlay').classList.remove('open');
+}
+function switchSidebarSection(id, btn) {
+  document.querySelectorAll('.sidebar-section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.sidebar-nav-item').forEach(b => b.classList.remove('active'));
+  document.getElementById('section-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ─── ÉQUIPES ─────────────────────────────────────────────
+function renderTeamsList() {
+  const list = document.getElementById('teamsList');
+  list.innerHTML = '';
+  const teams = Object.entries(GROUPS_DATA).flatMap(([letter, data]) =>
+    data.teams.map(name => ({ name, group: letter }))
+  ).sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+
+  teams.forEach(({ name, group }) => {
+    const data = TEAM_DATA[name] || {};
+    const div = document.createElement('div');
+    div.className = 'team-list-item';
+    div.dataset.name = name.toLowerCase();
+    div.innerHTML = `
+      <div class="team-list-flag">${getFlag(name)}</div>
+      <div class="team-list-info">
+        <div class="team-list-name">${name}</div>
+        <div class="team-list-meta">${data.participations || '?'} participation(s) · ${data.titres && data.titres.length ? '🏆 ' + data.titres.length + ' titre(s)' : 'Aucun titre'}</div>
+      </div>
+      <div class="team-list-group" style="color:${GROUP_COLORS[group]}">Gr.${group}</div>
+    `;
+    div.addEventListener('click', () => showTeamFiche(name, group));
+    list.appendChild(div);
+  });
+}
+
+function filterTeams() {
+  const q = document.getElementById('teamSearchInput').value.toLowerCase();
+  document.querySelectorAll('.team-list-item').forEach(el => {
+    el.style.display = el.dataset.name.includes(q) ? '' : 'none';
+  });
+}
+
+function showTeamsList() {
+  document.getElementById('teamFiche').classList.remove('active');
+  document.getElementById('teamsListView').style.display = '';
+}
+
+function showTeamFiche(teamName, group) {
+  const data = TEAM_DATA[teamName] || {};
+  const color = GROUP_COLORS[group] || 'var(--accent)';
+
+  document.getElementById('ficheFlag').textContent = getFlag(teamName);
+  document.getElementById('ficheName').textContent = teamName;
+  document.getElementById('ficheGroup').textContent = `Groupe ${group}`;
+
+  // Stats
+  const titreCount = data.titres ? data.titres.length : 0;
+  document.getElementById('ficheStats').innerHTML = `
+    <div class="fiche-stat">
+      <div class="fiche-stat-num">${data.participations || '?'}</div>
+      <div class="fiche-stat-lbl">Participations</div>
+    </div>
+    <div class="fiche-stat">
+      <div class="fiche-stat-num" style="color:${titreCount ? 'var(--accent)' : 'var(--text2)'}">${titreCount}</div>
+      <div class="fiche-stat-lbl">Titre(s)</div>
+    </div>
+    <div class="fiche-stat" style="grid-column:1/-1">
+      <div class="fiche-stat-num" style="font-size:14px;font-family:var(--font-ui);color:var(--text2);">${data.meilleur || '—'}</div>
+      <div class="fiche-stat-lbl">Meilleur résultat</div>
+    </div>
+  `;
+
+  // Titres
+  const titreHTML = data.titres && data.titres.length
+    ? data.titres.map(y => `<div class="fiche-title-badge">🏆 ${y}</div>`).join('')
+    : `<span style="font-family:var(--font-ui);font-size:11px;color:var(--text2);">Aucun titre mondial</span>`;
+  document.getElementById('ficheTitles').innerHTML = `
+    <div class="fiche-section-title">🏆 Titres</div>
+    <div class="fiche-titles-list">${titreHTML}</div>
+  `;
+
+  // Matches
+  const teamMatches = MATCHES.filter(m => m.home === teamName || m.away === teamName);
+  const matchesHTML = teamMatches.map(m => {
+    const score = SCORES[m.id];
+    const scoreStr = score && score.home !== undefined ? `${score.home}–${score.away}` : '–';
+    const opponent = m.home === teamName ? m.away : m.home;
+    const side = m.home === teamName ? 'DOM.' : 'EXT.';
+    return `
+      <div class="fiche-match-row">
+        <div>
+          <div class="fiche-match-teams">${getFlag(teamName)} vs ${getFlag(opponent)} ${opponent}</div>
+          <div class="fiche-match-date">${m.date} · ${side} · ${m.city}</div>
+        </div>
+        <div class="fiche-match-score">${scoreStr}</div>
+      </div>`;
+  }).join('');
+  document.getElementById('ficheMatchesList').innerHTML = matchesHTML;
+
+  document.getElementById('teamsListView').style.display = 'none';
+  document.getElementById('teamFiche').classList.add('active');
+
+  // Also filter main calendar
+  closeSidebar();
+  filterByTeam(teamName);
+}
+
+function filterByTeam(teamName) {
+  // Switch to calendar tab
+  const calTab = document.querySelector('.tab.active');
+  showView('calendar', document.querySelector('.tab'));
+  currentGroup = 'all';
+  currentSearch = teamName.toLowerCase();
+  document.getElementById('searchInput').value = teamName;
+  applyFilters();
+}
+
+// ─── PALMARÈS ────────────────────────────────────────────
+function renderPalmares() {
+  const list = document.getElementById('palmaresList');
+  // Count titles per team for display
+  const counts = {};
+  PALMARES.forEach(p => { counts[p.winner] = (counts[p.winner]||0) + 1; });
+
+  list.innerHTML = PALMARES.map((p, i) => `
+    <div class="palmares-item">
+      <div class="palmares-year">${p.year}</div>
+      <div class="palmares-flag">${p.flag}</div>
+      <div class="palmares-info">
+        <div class="palmares-winner">${p.winner}</div>
+        <div class="palmares-host">Hôte : ${p.host} · Finale : ${p.score}</div>
+      </div>
+      <div class="palmares-trophy">${i === 0 ? '🥇' : ''}</div>
+    </div>
+  `).join('');
+}
+
+// ─── ACCUEIL: Matchs Haïti ───────────────────────────────
+function renderHaitiMatches() {
+  const haitiMatches = MATCHES.filter(m => m.home === 'Haïti' || m.away === 'Haïti');
+  const el = document.getElementById('haitiMatches');
+  if (!el) return;
+  el.innerHTML = haitiMatches.map(m => {
+    const score = SCORES[m.id];
+    const scoreStr = score && score.home !== undefined ? `<strong style="color:var(--accent)">${score.home}–${score.away}</strong>` : '<span style="color:var(--text2)">—</span>';
+    const opponent = m.home === 'Haïti' ? m.away : m.home;
+    return `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--border);font-family:var(--font-ui);font-size:11px;">
+        <div>
+          <div style="color:var(--text);font-weight:600;">${getFlag('Haïti')} Haïti vs ${getFlag(opponent)} ${opponent}</div>
+          <div style="color:var(--text2);margin-top:2px;">${m.date} · ${m.city}</div>
+        </div>
+        <div>${scoreStr}</div>
+      </div>`;
+  }).join('');
+}
+
+// ─── INIT ────────────────────────────────────────────────
+renderCalendar();
+renderGroups();
+renderBracket();
+renderLegend();
+renderTeamsList();
+renderPalmares();
+renderHaitiMatches();
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Restore persisted preferences
+(function restorePrefs() {
+  const s = loadState();
+
+  // Thème
+  if (!s.isDark) {
+    document.body.classList.add('theme-light');
+    ['themeIcon','themeIcon2'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = '🌙'; });
+    ['themeLabel','themeLabel2'].forEach(id => { const el = document.getElementById(id); if(el) el.textContent = 'Sombre'; });
+  }
+
+  // Couleur accent
+  if (s.accent) {
+    document.documentElement.style.setProperty('--accent', s.accent);
+    document.querySelector('.countdown-bar').style.background =
+      `linear-gradient(135deg, ${s.accent} 0%, var(--accent2) 100%)`;
+    ['accentPicker','accentPickerSidebar'].forEach(id => { const el = document.getElementById(id); if(el) el.value = s.accent; });
+  }
+  if (s.accent2) {
+    document.documentElement.style.setProperty('--accent2', s.accent2);
+    ['accentPicker2','accentPicker2Sidebar'].forEach(id => { const el = document.getElementById(id); if(el) el.value = s.accent2; });
+  }
+
+  // Police
+  if (s.font) {
+    document.body.style.fontFamily = s.font;
+    ['select[onchange="setFont(this.value)"]', '#fontSelectSidebar'].forEach(sel => {
+      const el = document.querySelector(sel);
+      if (el) [...el.options].forEach(o => { o.selected = o.value === s.font; });
+    });
+  }
+})();
+
+// Style active filter buttons
+document.querySelectorAll('.filter-btn:not(:first-child)').forEach(btn => {
+  const group = btn.getAttribute('onclick').match(/'([A-L])'/)?.[1];
+  if (group) btn.style.borderColor = GROUP_COLORS[group];
+});
+</script>
+</body>
+</html>
